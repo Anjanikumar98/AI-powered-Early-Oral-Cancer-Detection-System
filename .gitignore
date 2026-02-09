@@ -1,0 +1,9 @@
+# Ignore ML model files
+*.h5
+*.keras
+*.pt
+
+# Ignore datasets
+dataset/
+images/
+
